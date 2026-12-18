@@ -134,12 +134,12 @@ button svg {
   content: "";
   position: absolute;
   inset: 0;
-  background: url(assets/village.webp) center/cover no-repeat;
+  background: url(./village.webp) center/cover no-repeat;
   z-index: -3;
 }
 .art {
   right: 39%;
-  background-image: url(assets/cover.webp);
+  background-image: url(./cover.webp);
   background-size: max(188%, 150svh) auto;
   background-position: 18% center;
   mask-image: linear-gradient(to right, #000 88%, transparent);
@@ -228,7 +228,7 @@ header .brand {
   width: 47px;
   border-radius: 50%;
   display: inline-block;
-  background: #ffda80 url(assets/pair.webp) 4% 7% / 275% auto;
+  background: #ffda80 url(./pair.webp) 4% 7% / 275% auto;
   border: 2px solid #c78729;
 }
 .tabs {
@@ -254,7 +254,7 @@ header .brand {
   overflow: hidden;
   height: calc(100svh - var(--bar));
   min-height: 510px;
-  background: url(assets/village.webp) center/100% 100% no-repeat;
+  background: url(./village.webp) center/100% 100% no-repeat;
 }
 .loc {
   position: absolute;
@@ -337,7 +337,7 @@ header .brand {
 .sprite {
   aspect-ratio: 0.827;
   display: inline-block;
-  background: url(assets/pair.webp) left center/181.4% auto no-repeat;
+  background: url(./pair.webp) left center/181.4% auto no-repeat;
   width: 100px;
 }
 .spr {
@@ -435,7 +435,7 @@ header .brand {
 .banner {
   background:
     linear-gradient(90deg, #d1f6d8 5%, #ebffd7ec 34%, transparent 76%),
-    url(assets/village.webp) center top/cover;
+    url(./village.webp) center top/cover;
   border-radius: 24px;
   padding: 23px 4%;
   position: relative;
@@ -1012,7 +1012,7 @@ input[type="checkbox"] {
     z-index: -1;
     background:
       linear-gradient(180deg, #fff0 60%, #3b420b55),
-      url(assets/village.webp) center / 100% 100%;
+      url(./village.webp) center / 100% 100%;
   }
   .l0 {
     left: 17%;
@@ -1078,7 +1078,7 @@ input[type="checkbox"] {
 }
 @media (max-width: 760px) and (orientation: portrait), (max-aspect-ratio: 3/4) {
   .map {
-    background-image: url(assets/portrait.webp);
+    background-image: url(./portrait.webp);
   }
   .map:before {
     display: none;
@@ -1486,7 +1486,7 @@ dialog ol {
 .cam {
   position: relative;
   aspect-ratio: 4 / 3;
-  background: #173d30 url(assets/village.webp) center / cover;
+  background: #173d30 url(./village.webp) center / cover;
   border-radius: 18px;
   overflow: hidden;
 }
